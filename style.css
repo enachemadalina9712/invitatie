@@ -130,6 +130,6 @@ background-position: center center;transform:scale(1.02)}.overlay{position:absol
 /* Telefon mobil */
 @media (max-width: 768px) {
   .hero-bg {
-    background-position: 38% center;
+    background-position: 20% center;
   }
 }
