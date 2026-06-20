@@ -123,3 +123,13 @@
   .location-details{padding:0 20px;}
   .location-card .location-buttons{padding:0 18px;}
 }
+
+/* Telefon mobil */
+@media (max-width: 768px){
+
+    .hero-image img{
+        object-fit: cover;
+        object-position: center 35%;
+    }
+
+}
