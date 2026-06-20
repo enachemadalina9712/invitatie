@@ -129,7 +129,8 @@
 
     .hero-image img{
         object-fit: cover;
-        object-position: center 35%;
+        object-position: center 28%;
+        transform: scale(1.05);
     }
 
 }
