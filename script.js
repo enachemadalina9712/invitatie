@@ -30,7 +30,7 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
 // Pentru centralizare automată în Google Sheets, pune aici URL-ul Web App din Google Apps Script.
 // Până îl adaugi, formularul trimite răspunsul pe email prin FormSubmit.
-const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzoQr8vTc8VKfZ1VZzYpF7mzMqvPYXL5ZBxRv6hO_pohMZPvwHgyRgSfHEz48wxGbra/exec';
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxfM95CqTVfJ1lMwmGbOSSFfs4opbEYxyVfQzoJ8R7EB31WZzS9N26oJGvIpOtgpWZH/exec';
 const guestForm = document.getElementById('guestForm');
 const formStatus = document.getElementById('formStatus');
 
